@@ -19,7 +19,7 @@ Desenvolvedor em formação, com foco em **Backend Java**, construção de APIs 
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Auth JWT API](https://github.com/matheusfideles-stack/auth-jwt-api) | API de autenticação e autorização com JWT | Java, Spring Boot, JWT, MySQL |
+| [Pedidos Saga](https://github.com/matheusfideles-stack/Pedidos-Saga) | API e CRM de pedidos | Java, Spring Boot, JWT, SQL |
 | [Med Voll API](https://github.com/matheusfideles-stack/med-voll) | API REST para gerenciamento de médicos | Java, Spring Boot, Flyway, PostgreSQL |
 | [OS Manager](https://github.com/matheusfideles-stack/os-manager) | Sistema de ordens de serviço com API e interface web | Java, Spring Boot, PHP, HTML, CSS, JavaScript |
 | [QR Code Generator API](https://github.com/matheusfideles-stack/qr-code-generator) | API para geração de QR Codes | Java, Spring Boot, REST |
