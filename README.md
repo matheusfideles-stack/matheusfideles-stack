@@ -30,7 +30,7 @@ Desenvolvedor em formação, com foco em **Backend Java**, construção de APIs 
 
 - **GitHub:** [matheusfideles-stack](https://github.com/matheusfideles-stack)
 - **E-mail:** [matheusfideles.stack@gmail.com](mailto:matheusfideles.stack@gmail.com)
-- **LinkedIn:** [Meu LinkedIn](www.linkedin.com/in/matheusfideles-dev)
+- **LinkedIn:** [Meu LinkedIn]([www.linkedin.com/in/matheusfidelesaraujo])
 
 ---
 
